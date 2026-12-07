@@ -5,7 +5,7 @@
      xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Pixels &amp; Prompts™: The Business &amp; Technology of Photography</title>
-    <link>https://pxl8it333.com</link>
+    <link>https://www.pxl8it.photo/newsletter</link>
     <atom:link href="https://pxl8it.github.io/pixels-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>The podcast edition of Pixels &amp; Prompts™, the PXL8IT Productions newsletter — the business and technology of photography, from a working photographer in Central Florida. Systems, money, marketing, and the AI team behind the scenes.</description>
     <language>en-us</language>
@@ -25,15 +25,15 @@
     <image>
       <url>https://pxl8it.github.io/pixels-podcast/cover-pixel.jpg</url>
       <title>Pixels &amp; Prompts™: The Business &amp; Technology of Photography</title>
-      <link>https://pxl8it333.com</link>
+      <link>https://www.pxl8it.photo/newsletter</link>
     </image>
 
     <item>
       <title>Pixels &amp; Prompts #2: It's Fast. We Have Feelings</title>
-      <description>The podcast edition of PIXELS, the PXL8IT Productions newsletter. Jason Row spent months refusing to offer AI photo critiques, then did the homework, tested a leading AI service on his own award-winning photograph, and changed his mind. Edition 2 tells the whole argument: the case for the human, the case for the machine, the dog photo that settled it, and why PXL8IT now presents both and lets the customer decide.</description>
-      <itunes:summary>The podcast edition of PIXELS, the PXL8IT Productions newsletter. Jason Row spent months refusing to offer AI photo critiques, then did the homework, tested a leading AI service on his own award-winning photograph, and changed his mind. Edition 2 tells the whole argument: the case for the human, the case for the machine, the dog photo that settled it, and why PXL8IT now presents both and lets the customer decide.</itunes:summary>
+      <description>The podcast edition of Pixels &amp; Prompts™, the PXL8IT Productions newsletter. Jason Row spent months refusing to offer AI photo critiques, then did the homework, tested a leading AI service on his own award-winning photograph, and changed his mind. Edition 2 tells the whole argument: the case for the human, the case for the machine, the dog photo that settled it, and why PXL8IT now presents both and lets the customer decide.</description>
+      <itunes:summary>The podcast edition of Pixels &amp; Prompts™, the PXL8IT Productions newsletter. Jason Row spent months refusing to offer AI photo critiques, then did the homework, tested a leading AI service on his own award-winning photograph, and changed his mind. Edition 2 tells the whole argument: the case for the human, the case for the machine, the dog photo that settled it, and why PXL8IT now presents both and lets the customer decide.</itunes:summary>
       <pubDate>Mon, 07 Dec 2026 12:20:00 GMT</pubDate>
-      <enclosure url="https://muse.ai/podcasts/media/1253019404552482/089ad539-9926-4744-8c80-0a3dbc7645e3/ep-19ad4cc4-e8d7-4904-bb96-fc9dc7242452.mp3" length="6096894" type="audio/mpeg"/>
+      <enclosure url="https://pxl8it.github.io/pixels-podcast/pixels-prompts-2-its-fast-we-have-feelings-2026-12-07.mp3" length="6096894" type="audio/mpeg"/>
       <guid isPermaLink="false">ep-19ad4cc4-e8d7-4904-bb96-fc9dc7242452</guid>
       <itunes:duration>379</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -45,7 +45,7 @@
       <description>The podcast edition of Pixels &amp; Prompts™, the PXL8IT Productions newsletter. Jason Row's system: an AI operator, a team with lanes, written briefs with deadlines, real payment plumbing, one voice on every channel, and rules with teeth.</description>
       <itunes:summary>The podcast edition of Pixels &amp; Prompts™, the PXL8IT Productions newsletter. Jason Row's system: an AI operator, a team with lanes, written briefs with deadlines, real payment plumbing, one voice on every channel, and rules with teeth.</itunes:summary>
       <pubDate>Mon, 23 Nov 2026 14:27:37 GMT</pubDate>
-      <enclosure url="https://muse.ai/podcasts/media/1253019404552482/089ad539-9926-4744-8c80-0a3dbc7645e3/ep-25a79ee6-3fe1-45c6-904a-694af05e18a6.mp3" length="3665893" type="audio/mpeg"/>
+      <enclosure url="https://pxl8it.github.io/pixels-podcast/pixels-1-how-i-set-up-an-ai-team-to-run-my-photography-business-2026-11-23.mp3" length="3665893" type="audio/mpeg"/>
       <guid isPermaLink="false">ep-25a79ee6-3fe1-45c6-904a-694af05e18a6</guid>
       <itunes:duration>452</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
